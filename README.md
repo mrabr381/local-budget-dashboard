@@ -7,8 +7,6 @@
 
 > See where your money went this month — your bank file never leaves your computer.
 
-![Dashboard after loading the sample month: money-in / money-out / money-left cards, spending-by-category doughnut, budget-vs-spent bars, and the budget table](assets/screenshot.png)
-
 ![Demo: clicking "Try sample data" loads the sample month and the charts appear](assets/demo.gif)
 
 **Live demo:** https://mrabr381.github.io/local-budget-dashboard/
@@ -75,7 +73,6 @@ run in CI on every push (`.github/workflows/ci.yml`).
 - `js/sample-data.js` — one realistic demo month
 - `test/budget.test.js` — the test suite
 - `assets/hero.svg` — banner
-- `assets/screenshot.png` — dashboard after loading sample data
 - `assets/demo.gif` — short demo of loading the sample month
 
 ## License
